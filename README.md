@@ -229,10 +229,3 @@ I actively explore open-source projects, contribute code and improve my engineer
 
 ---
 
-<p align="center">
-  ⭐ <b>Keep Learning · Keep Building · Keep Contributing</b> ⭐
-</p>
-
-<p align="center">
-  <i>Turning ideas into intelligent solutions, one project at a time.</i>
-</p>
