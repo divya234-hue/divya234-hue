@@ -80,7 +80,6 @@ I enjoy developing end-to-end AI systems, from model training and evaluation to 
 - Built as an educational, non-clinical prediction demo.
 
 ### 4. 😊 Face Emotion Detection
-
 **Tech Stack:** Python, TensorFlow, Keras, CNN, OpenCV
 
 🔗 [View Repository](https://github.com/divya234-hue/face-emotion-detection)
