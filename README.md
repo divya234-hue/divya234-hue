@@ -19,13 +19,11 @@
 </p>
 
 ---
-
 ## 👩‍💻 About Me
 
 I'm a B.Tech Artificial Intelligence and Data Science student at **Poornima University, Jaipur**, passionate about building intelligent applications and solving real-world problems through Artificial Intelligence.
 
 I enjoy developing end-to-end AI systems, from model training and evaluation to LLM integration, backend development and user-facing applications.
-
 - 🎓 **Degree:** B.Tech in Artificial Intelligence & Data Science
 - 🏫 **University:** Poornima University, Jaipur
 - 📅 **Graduation:** 2028
@@ -35,8 +33,7 @@ I enjoy developing end-to-end AI systems, from model training and evaluation to 
 - 🔍 **Currently Exploring:** RAG, LLMs, LangChain, LangGraph and AI Agents
 - 🌍 **Open Source:** Contributor to GaussX
 - 🎯 **Goal:** Building reliable, scalable and production-oriented AI applications.
-
----
+- ---
 
 ## 🚀 Featured Projects
 
@@ -212,9 +209,8 @@ I actively explore open-source projects, contribute code and improve my engineer
 - Qdrant
 - ChromaDB
 - Vector Storage and Retrieval
-
+- 
 ### ☁️ Cloud, DevOps & Tools
-
 <p>
   <img src="https://skillicons.dev/icons?i=docker,aws,kafka,git,github,postman,maven,idea,vscode,jupyter" alt="Cloud and Developer Tools"/>
 </p>
@@ -251,16 +247,6 @@ I actively explore open-source projects, contribute code and improve my engineer
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=divya234-hue&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
-
----
-
-## 📚 Certifications
-
-- Python – GeeksforGeeks
-- LangChain and LangGraph – IBM
-- Claude Certificate – Anthropic
-
----
 
 ## 🎯 Currently Learning & Building
 
