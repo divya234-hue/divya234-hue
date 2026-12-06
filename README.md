@@ -38,7 +38,6 @@ I work across the AI development lifecycle — from data processing and model de
 - 🎯 **Career Goal:** Building reliable, scalable and production-oriented AI systems.
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 01. 🧠 Semantic Cache & Cost-Aware RAG Engine
