@@ -7,9 +7,7 @@
 <p align="center">
   <a href="https://github.com/divya234-hue">
     <img src="https://img.shields.io/badge/GitHub-divya234--hue-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-  
+  </a
   <a href="https://www.linkedin.com/in/divya-bharti-46035b33b/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
