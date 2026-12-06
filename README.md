@@ -219,13 +219,9 @@ I enjoy contributing to open-source projects, collaborating with developers and 
 - Open-source collaboration and software engineering practices.
 
 ---
-
 ## 🌱 My Engineering Philosophy
-
 I believe in learning by building, experimenting with new technologies, understanding systems deeply and writing code that solves meaningful problems.
-
 **My focus is not just on using AI models, but on engineering complete, reliable and useful AI applications.**
-
 ---
 
 ## 🤝 Let's Connect
@@ -243,7 +239,6 @@ I'm always interested in connecting with AI engineers, researchers, developers a
     <img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail"/>
   </a>
 </p>
-
 <p align="center">
   <i>Building today. Engineering tomorrow. 🤖</i>
 </p>
