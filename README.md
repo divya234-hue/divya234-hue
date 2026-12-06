@@ -5,7 +5,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications;Engineering+RAG+and+LLM+Systems;Exploring+Multi-Agent+AI+Architectures;Turning+Ideas+Into+Real-World+AI+Solutions;Contributing+to+Open+Source" alt="Typing introduction"/>
 </p>
-
 <p align="center">
   <a href="https://github.com/divya234-hue">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
