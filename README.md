@@ -1,9 +1,11 @@
 # Hey, I'm Divya Bharti 👋
+
 ### Aspiring AI Engineer | Generative AI | Machine Learning | AI Systems
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications;Engineering+RAG+and+LLM+Systems;Exploring+Multi-Agent+AI+Architectures;Turning+Ideas+Into+Real-World+AI+Solutions;Contributing+to+Open+Source" alt="Typing introduction"/>
 </p>
+
 <p align="center">
   <a href="https://github.com/divya234-hue">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -37,6 +39,7 @@ I work across the AI development lifecycle — from data processing and model de
 - 🎯 **Career Goal:** Building reliable, scalable and production-oriented AI systems.
 
 ---
+
 ## 🚀 Featured Projects
 
 ### 01. 🧠 Semantic Cache & Cost-Aware RAG Engine
@@ -218,9 +221,13 @@ I enjoy contributing to open-source projects, collaborating with developers and 
 - Open-source collaboration and software engineering practices.
 
 ---
+
 ## 🌱 My Engineering Philosophy
+
 I believe in learning by building, experimenting with new technologies, understanding systems deeply and writing code that solves meaningful problems.
+
 **My focus is not just on using AI models, but on engineering complete, reliable and useful AI applications.**
+
 ---
 
 ## 🤝 Let's Connect
@@ -238,6 +245,7 @@ I'm always interested in connecting with AI engineers, researchers, developers a
     <img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail"/>
   </a>
 </p>
+
 <p align="center">
   <i>Building today. Engineering tomorrow. 🤖</i>
 </p>
