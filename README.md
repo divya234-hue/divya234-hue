@@ -1,5 +1,4 @@
 # Hey, I'm Divya Bharti 👋
-
 ### Aspiring AI Engineer | Generative AI | Machine Learning | AI Systems
 
 <p align="center">
