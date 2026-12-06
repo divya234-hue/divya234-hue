@@ -1,20 +1,20 @@
-# Hey, I'm Divya Bharti 👋
+# Hey there! 👋 I'm Divya Bharti
 
-### Aspiring AI Engineer | Generative AI | Machine Learning | AI Systems
+### 🤖 Aspiring AI Engineer | Machine Learning | Generative AI | Open Source Contributor
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications;Engineering+RAG+and+LLM+Systems;Exploring+Multi-Agent+AI+Architectures;Turning+Ideas+Into+Real-World+AI+Solutions;Contributing+to+Open+Source" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications;Engineering+RAG+and+LLM+Systems;Exploring+Multi-Agent+AI+Architectures;Developing+End-to-End+ML+Systems;Contributing+to+Open+Source" alt="Typing introduction"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/divya234-hue">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-divya234--hue-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/divya-bharti-46035b33b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:db450293@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -22,99 +22,97 @@
 
 ## 👩‍💻 About Me
 
-I'm a B.Tech student specializing in **Artificial Intelligence and Data Science** at **Poornima University, Jaipur**.
+I'm a B.Tech Artificial Intelligence and Data Science student at **Poornima University, Jaipur**, passionate about building intelligent applications and solving real-world problems through Artificial Intelligence.
 
-My primary interest lies in **AI Engineering and Generative AI**, where I enjoy designing, developing, and experimenting with intelligent systems that solve practical problems.
+I enjoy developing end-to-end AI systems, from model training and evaluation to LLM integration, backend development and user-facing applications.
 
-I work across the AI development lifecycle — from data processing and model development to LLM integration, retrieval pipelines, backend engineering, and application development.
-
-- 🎓 **Degree:** B.Tech – Artificial Intelligence & Data Science
+- 🎓 **Degree:** B.Tech in Artificial Intelligence & Data Science
 - 🏫 **University:** Poornima University, Jaipur
 - 📅 **Graduation:** 2028
 - 📈 **CGPA:** 8.5/10
-- 🤖 **Primary Language:** Python
-- 🧠 **Core Interests:** AI Engineering, Machine Learning, Deep Learning, NLP and Generative AI
-- 🔍 **Exploring:** RAG, LLMs, AI Agents, LangChain and LangGraph
+- 🤖 **Primary Programming Language:** Python
+- 🧠 **Focus:** Machine Learning, Deep Learning, NLP, Computer Vision and Generative AI
+- 🔍 **Currently Exploring:** RAG, LLMs, LangChain, LangGraph and AI Agents
 - 🌍 **Open Source:** Contributor to GaussX
-- 🎯 **Career Goal:** Building reliable, scalable and production-oriented AI systems.
+- 🎯 **Goal:** Building reliable, scalable and production-oriented AI applications.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. 🧠 Semantic Cache & Cost-Aware RAG Engine
+### 1. 🧠 Semantic Cache & Cost-Aware RAG Engine
 
-**Python | FastAPI | React | TypeScript | Qdrant | Sentence Transformers**
+**Tech Stack:** Python, FastAPI, React, TypeScript, Qdrant, Sentence Transformers
 
-[View Repository](https://github.com/divya234-hue/Semantic-Cache-Cost-Aware-RAG-Engine)
+🔗 [View Repository](https://github.com/divya234-hue/Semantic-Cache-Cost-Aware-RAG-Engine)
 
-An intelligent document retrieval system designed around semantic caching, tenant isolation and cost-aware AI inference.
+- Built a full-stack Retrieval-Augmented Generation application supporting PDF and TXT document ingestion.
+- Implemented document chunking, embeddings and semantic retrieval using Sentence Transformers and Qdrant.
+- Developed tenant-scoped semantic caching with similarity thresholds, TTL and cache invalidation.
+- Implemented confidence-based escalation across local and optional LLM providers.
+- Added isolated Pytest tests with mocked providers.
+- Explored scalable and secure multi-tenant RAG architecture.
 
-- Developed document ingestion pipelines supporting PDF and TXT files.
-- Implemented embeddings, document chunking and semantic retrieval.
-- Built tenant-scoped semantic caching with similarity thresholds and TTL.
-- Implemented cache invalidation and confidence-based provider escalation.
-- Added automated testing using Pytest and mocked AI providers.
-- Explored secure, scalable multi-tenant RAG architecture.
+### 2. 🌐 Language Translation AI
 
-### 02. 🌐 Neural Machine Translation System
+**Tech Stack:** Python, PyTorch, Hugging Face Transformers, MarianMT, FastAPI, React, Docker
 
-**Python | PyTorch | Hugging Face | MarianMT | FastAPI | React | Docker**
+🔗 [View Repository](https://github.com/divya234-hue/language-translator)
 
-[View Repository](https://github.com/divya234-hue/language-translator)
+- Developed a neural machine translation application using locally running MarianMT models.
+- Supports English translation to and from French, German, Spanish and Hindi.
+- Integrated Hugging Face Transformers without relying on third-party translation APIs.
+- Implemented input validation, in-memory caching and latency logging.
+- Added automatic CPU/GPU selection, Docker support and Pytest tests.
 
-A locally running neural machine translation application without depending on third-party translation APIs.
+### 3. 📊 Mental Health Score Predictor
 
-- Integrated pretrained MarianMT translation models.
-- Supports English translation to and from Hindi, French, German and Spanish.
-- Implemented model inference using Hugging Face Transformers.
-- Added automatic CPU/GPU selection and in-memory caching.
-- Developed REST APIs with FastAPI.
-- Added Docker support and automated tests.
+**Tech Stack:** Python, Scikit-learn, Pandas, FastAPI
 
-### 03. 📊 Mental Health Score Predictor
+🔗 [View Repository](https://github.com/divya234-hue/Mental-Health-Scor)
 
-**Python | Scikit-learn | Pandas | FastAPI | Machine Learning**
-
-[View Repository](https://github.com/divya234-hue/Mental-Health-Scor)
-
-An educational machine learning project exploring predictive modeling using student-related data.
-
-- Developed an end-to-end ML pipeline using a 5,000-row dataset.
+- Developed a machine learning pipeline using a 5,000-row student dataset.
 - Compared Linear Regression and Random Forest models.
-- Achieved a test R² score of 0.878 using Random Forest.
-- Implemented feature engineering, scaling and categorical encoding.
-- Deployed the saved prediction pipeline through FastAPI.
-- Designed as a non-clinical educational prediction demonstration.
+- Achieved a test R² score of 0.878 with Random Forest on a 70/30 split.
+- Implemented preprocessing with scaling, log transformation, ordinal and one-hot encoding.
+- Deployed the saved ML pipeline through a FastAPI prediction endpoint and web form.
+- Built as an educational, non-clinical prediction demo.
 
-### 04. 😊 Facial Emotion Detection
+### 4. 😊 Face Emotion Detection
 
-**Python | TensorFlow | Keras | CNN | OpenCV**
+**Tech Stack:** Python, TensorFlow, Keras, CNN, OpenCV
 
-[View Repository](https://github.com/divya234-hue/face-emotion-detection)
+🔗 [View Repository](https://github.com/divya234-hue/face-emotion-detection)
 
-A deep learning application for recognizing facial expressions using convolutional neural networks.
-
-- Developed a CNN architecture for seven emotion classes.
-- Trained using approximately 49,800 images.
-- Implemented convolutional layers, dropout and Adam optimization.
+- Developed a Convolutional Neural Network to classify seven human emotions.
+- Trained on approximately 49,800 images.
+- Implemented three convolutional blocks, dropout and Adam optimization.
 - Applied data augmentation and early stopping.
 - Evaluated performance using confusion matrices and classification reports.
-- Integrated OpenCV Haar Cascade for image and webcam-based detection.
+- Integrated OpenCV Haar Cascade for image-based and real-time webcam emotion detection.
 
-### 05. 🔊 EchoSaathi – AI-Powered Accessibility Assistant
+### 5. 🔊 EchoSaathi – AI-Powered Accessibility Assistant
 
-**React | TypeScript | Python | WebSockets**
+**Tech Stack:** React, TypeScript, Python, WebSockets
 
-[View Repository](https://github.com/divya234-hue/EchoSaathi)
+🔗 [View Repository](https://github.com/divya234-hue/EchoSaathi)
 
-An accessibility-focused project exploring voice-based communication and intelligent assistance.
-
-- Developed a voice-oriented accessibility application.
+- Built an AI-powered accessibility assistant focused on voice-based communication.
 - Implemented real-time speech-to-text functionality.
 - Integrated multilingual text-to-speech capabilities.
-- Explored voice-assisted communication workflows.
+- Developed voice-assisted communication features.
 - Combined frontend and backend technologies to create an accessible user experience.
+
+---
+
+## 🏆 Open Source Contributions
+
+I actively explore open-source projects, contribute code and improve my engineering skills through real-world repositories.
+
+- **GaussX:** Contributed to the `jejjohnson/gaussx` project.
+- Successfully merged **PR #738**.
+
+🔗 [View My GitHub Profile](https://github.com/divya234-hue)
 
 ---
 
@@ -123,33 +121,42 @@ An accessibility-focused project exploring voice-based communication and intelli
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,ts" alt="Programming languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,ts" alt="Programming Languages"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
 </p>
 
-### 🤖 AI, Machine Learning & Deep Learning
+- Python (Primary)
+- Java
+- TypeScript
+- SQL
+- R
+
+### 🤖 Data Science, Machine Learning & Deep Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" alt="ML frameworks"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" alt="ML Frameworks"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 </p>
 
-- Supervised and Unsupervised Learning
 - Regression, Classification and Clustering
-- Random Forest, Decision Trees, KNN and SVM
-- Feature Engineering and Model Optimization
+- Random Forest, Decision Trees, KNN, SVM and XGBoost
+- Feature Engineering and Cross-Validation
+- Hyperparameter Tuning and Model Optimization
+- Model Evaluation: Precision, Recall, F1-Score and ROC-AUC
 - CNN, RNN, LSTM and Transformers
-- Model Evaluation and Performance Metrics
+- Transfer Learning
 - NumPy, Pandas, Matplotlib and Seaborn
 
 ### 🧠 Generative AI, NLP & LLM Engineering
 
 <p>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=for-the-badge"/>
 </p>
 
 - Large Language Models (LLMs)
@@ -158,51 +165,96 @@ An accessibility-focused project exploring voice-based communication and intelli
 - Semantic Search and Semantic Caching
 - Prompt Engineering
 - Natural Language Processing
+- Machine Translation
 - LangChain and LangGraph
 - AI Agents and Multi-Agent Systems
 - Model Integration and Inference
 
-### ⚙️ Backend, Frontend & Tools
+### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,react,tailwind,docker,git,github,vscode,jupyter"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" alt="Frontend Technologies"/>
 </p>
 
-- FastAPI, REST APIs and Pydantic
-- React, TypeScript, HTML and CSS
+- HTML5
+- CSS3
+- React.js
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Bootstrap
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,python,java" alt="Backend Technologies"/>
+</p>
+
+- Python and FastAPI
+- REST API Development
+- Pydantic
+- Backend Integration
+- API Development and Validation
+
+### 🗄️ Databases & Data Storage
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite" alt="Databases"/>
+  <img src="https://img.shields.io/badge/H2-09476B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ChromaDB-5B45D5?style=for-the-badge"/>
+</p>
+
+- MySQL
+- PostgreSQL
+- SQLite
+- H2 Database
+- Qdrant
+- ChromaDB
+- Vector Storage and Retrieval
+
+### ☁️ Cloud, DevOps & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,kafka,git,github,postman,maven,idea,vscode,jupyter" alt="Cloud and Developer Tools"/>
+</p>
+
+- Docker and Containerization
+- AWS
+- Apache Kafka
+- Git and GitHub
+- Postman
+- Apache Maven
+- IntelliJ IDEA
+- VS Code
+- Jupyter Notebook
+
+### 🧪 Testing & Core Computer Science
+
 - Pytest and Automated Testing
-- Docker and Git/GitHub
-- SQLite and Qdrant
-- VS Code and Jupyter Notebook
+- Unit Testing and API Testing
+- Debugging and Troubleshooting
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
+- Database Management Systems (DBMS)
+- Computer Networks (CN)
 
 ---
 
-## 🏆 Open Source Contributions
-
-I enjoy contributing to open-source projects, collaborating with developers and learning through real-world codebases.
-
-**GaussX**
-- Contributed to the `jejjohnson/gaussx` repository.
-- Successfully merged **PR #738**.
-
-[Explore My GitHub Contributions](https://github.com/divya234-hue)
-
----
-
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=divya234-hue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya234-hue&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=divya234-hue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya234-hue&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=divya234-hue&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=divya234-hue&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
 
-## 📜 Certifications
+## 📚 Certifications
 
 - Python – GeeksforGeeks
 - LangChain and LangGraph – IBM
@@ -210,15 +262,15 @@ I enjoy contributing to open-source projects, collaborating with developers and 
 
 ---
 
-## 🔭 Currently Learning & Building
+## 🎯 Currently Learning & Building
 
-- Advanced RAG architectures and retrieval optimization.
-- LLM application development and evaluation.
-- Multi-agent AI systems and tool-calling workflows.
-- Production-ready AI backends using FastAPI.
-- Efficient model inference and deployment.
-- Machine Learning and Deep Learning fundamentals.
-- Open-source collaboration and software engineering practices.
+- 🔍 Advanced Retrieval-Augmented Generation systems
+- 🧠 LLM application development and optimization
+- 🤖 Multi-agent AI systems and tool-calling workflows
+- ⚡ Production-ready AI backends with FastAPI
+- 🌍 Open-source contributions and collaborative development
+- 📈 Machine Learning and Deep Learning
+- ☁️ Cloud technologies and scalable AI deployment
 
 ---
 
@@ -232,18 +284,20 @@ I believe in learning by building, experimenting with new technologies, understa
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with AI engineers, researchers, developers and open-source contributors.
-
 <p align="center">
   <a href="https://github.com/divya234-hue">
-    <img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/divya-bharti-46035b33b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:db450293@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+</p>
+
+<p align="center">
+  💬 Always happy to connect with AI engineers, developers, researchers and open-source contributors.
 </p>
 
 <p align="center">
