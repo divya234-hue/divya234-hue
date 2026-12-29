@@ -31,9 +31,10 @@ I enjoy developing end-to-end AI systems, from model training and evaluation to 
 - 🤖 **Primary Programming Language:** Python
 - 🧠 **Focus:** Machine Learning, Deep Learning, NLP, Computer Vision and Generative AI
 - 🔍 **Currently Exploring:** RAG, LLMs, LangChain, LangGraph and AI Agents
-- 🌍 **Open Source:** Contributor to GaussX
+- 🌍 **Open Source:** Contributor to caudal, mvGPT and GaussX (4 merged PRs)
 - 🎯 **Goal:** Building reliable, scalable and production-oriented AI applications.
-- ---
+
+---
 
 ## 🚀 Featured Projects
 
@@ -66,7 +67,7 @@ I enjoy developing end-to-end AI systems, from model training and evaluation to 
 
 **Tech Stack:** Python, Scikit-learn, Pandas, FastAPI
 
-🔗 [View Repository](https://github.com/divya234-hue/Mental-Health-Scor)
+🔗 [View Repository](https://github.com/divya234-hue/mental-health-score-)
 
 - Developed a machine learning pipeline using a 5,000-row student dataset.
 - Compared Linear Regression and Random Forest models.
@@ -106,10 +107,11 @@ I enjoy developing end-to-end AI systems, from model training and evaluation to 
 
 I actively explore open-source projects, contribute code and improve my engineering skills through real-world repositories.
 
-- **GaussX:** Contributed to the `jejjohnson/gaussx` project.
-- Successfully merged **PR #738**.
+- **caudal** (AI agent memory): added a minimum-score filter to the Java API and the Python package, with tests. [PR #71](https://github.com/caudal-labs/caudal/pull/71), merged
+- **mvGPT** (GPT in PyTorch): wrote tests for LoRA fine-tuning and the DPO loss. [PR #26](https://github.com/nenuadrian/mvGPT/pull/26) and [PR #30](https://github.com/nenuadrian/mvGPT/pull/30), merged
+- **GaussX** (`jejjohnson/gaussx`): validated noise and taper shapes in the ensemble Kalman gain functions. [PR #738](https://github.com/jejjohnson/gaussx/pull/738), merged
 
-🔗 [View My GitHub Profile](https://github.com/divya234-hue)
+🔗 [All my merged pull requests](https://github.com/search?q=author%3Adivya234-hue+is%3Apr+is%3Amerged+-user%3Adivya234-hue&type=pullrequests)
 
 ---
 
@@ -209,8 +211,9 @@ I actively explore open-source projects, contribute code and improve my engineer
 - Qdrant
 - ChromaDB
 - Vector Storage and Retrieval
-- 
+
 ### ☁️ Cloud, DevOps & Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=docker,aws,kafka,git,github,postman,maven,idea,vscode,jupyter" alt="Cloud and Developer Tools"/>
 </p>
